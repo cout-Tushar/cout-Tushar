@@ -151,11 +151,11 @@ AI-powered API testing CLI, published as an npm package.
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=TusharMishra&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=cout-Tushar&theme=tokyonight&hide_border=true" />
 
 </div>
 
-> Replace `TusharMishra` above with your exact GitHub username if it differs.
+
 
 <br/>
 
